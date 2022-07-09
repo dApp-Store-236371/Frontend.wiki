@@ -3,8 +3,8 @@ Welcome to the dAppStore user guide, we will cover the following topics:
 * How to integrate your web3 wallet
 * How to browse applications
 * How to purchase and rate applications
-* How to upload applications
 * How to download applications
+* How to upload applications
 * How to update applications
 
 ## How to integrate your web3 wallet
@@ -30,7 +30,25 @@ In order to purchase the app, simply click the "Purchase" button at the bottom.
 
 Friendly reminder: Don't forget to confirm the transaction through your web3 wallet application.
 
-Once you purchased an app, you will be able to rate it. In order to do so, open the application details one more time, and pick the amount of stars at the top of the window in order to pick your rating.
+Once you purchase an app, you will be able to rate it. In order to do so, open the application details one more time, and pick the number of stars at the top of the window in order to pick your rating.
+
+## How to download applications
+In order to download an app, you would have to purchase it first.
+After you do, you can click again on the app square, and at the bottom, there will be a "download" button.
+Note that downloading an app is supported only through the desktop application.
 
 ## How to upload applications
+In order to upload an app, first, navigate to the "Upload" page through the left side bar.
+On this page, fill out the information needed such as the name, description, price, etc.
+Once you filled in the information, pass in your application executable and click on the upload button.
+Note that uploading an app is supported only through the desktop application.
+
+## How to update applications
+In order to update an app, first, navigate to your published apps page through the left side bar.
+On this page, you will see all applications you have uploaded to the app store.
+In order to update one of them, click on the matching update button, and fill in the updated information such as the name, description, price, etc.
+Note that updating an app is supported only through the desktop application.
+
+
+
 
