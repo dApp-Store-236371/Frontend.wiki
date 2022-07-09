@@ -9,7 +9,7 @@ Welcome to the dAppStore user guide, we will cover the following topics:
 
 ## How to integrate your web3 wallet
 
-When first opening the application, you will be prompted with three options of integrations - MetaMask, BinanceChain, and WalletConnect.
+When first opening the application, you will be prompted with two options of integrations - MetaMask or WalletConnect.
 
 Click on the one that matches your wallet provider and scan the QR code via your wallet provider app and accept the connection.
 
@@ -23,6 +23,7 @@ You could filter applications by three different methods:
 
 Note that browsing applications can be done both on the blockchain and on a 3rd party server which in the future will enable smarter app suggestions.
 By default, searches will be performed on the blockchain. If you wish to perform searches on the server, click on the cog icon on the top-left side and tick "Use Server For Searches".
+**Note**: A separate "db-updater" application has to be running "somewhere" for the database to be updated with new enteries/rating/updates.
 
 ## How to purchase and rate applications
 Once you picked an app you wish to purchase, click on its "Details" button which will open a window with the app details.
@@ -35,12 +36,17 @@ Once you purchase an app, you will be able to rate it. In order to do so, open t
 ## How to download applications
 In order to download an app, you would have to purchase it first.
 After you do, you can click again on the app square, and at the bottom, there will be a "download" button.
+
+After downloading an app, you will be able to see it's status (progres, download speed, etc) in the "Status Page".
 Note that downloading an app is supported only through the desktop application.
 
 ## How to upload applications
 In order to upload an app, first, navigate to the "Upload" page through the left side bar.
 On this page, fill out the information needed such as the name, description, price, etc.
 Once you filled in the information, pass in your application executable and click on the upload button.
+After uploading an app, you will be able to see it's status (upload speed, etc) in the "Status Page".
+
+You may also re-upload an app by clicking on the "Seed" button under the "Published Apps" page - simply choose an identical file.
 Note that uploading an app is supported only through the desktop application.
 
 ## How to update applications
