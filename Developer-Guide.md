@@ -13,7 +13,8 @@ We used Web3JS to communicate with the smart contract.
 All the functions which communicate directly with the blockchain are under the "Web3Communication" folder.
 The dAppstore ABI and adress are stored here as well.
 
-Webapp is currently hosted at : https://dappstore236371.pythonanywhere.com/#/
+Webapp is currently hosted at : https://dappstore236371.pythonanywhere.com/#/ .
+
 We use WalletConnect as a bridge between our application and web3 wallets such as Metamask and more.
 
 ## Desktop App
