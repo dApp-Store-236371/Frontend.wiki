@@ -24,21 +24,21 @@ The desktop application is based on the "Electron" framework.<br/>
 Electron allows us to display the very same web application, but as a desktop application, with some additional capabilities which are not possible for an app running in a web browser environment (such as freely access the filesystem).<br/>
 It's files are located under the Frontend repo, under the "electron" folder.<br/>
 
-When developing, serve React on localhost:3000 (or change it under ElectronCommunication/SharedElectronConstants). This allows the usage of  hot-reload for a swift development.<br/>
-When packaged, no other operations need to be done aside from clicking openning the .exe.<br/>
+When developing, serve React on localhost:3000 (or change it under ElectronCommunication/SharedElectronConstants). This allows the usage of hot-reload for a swift development.<br/>
+When packaged, no other operations need to be done aside from clicking the .exe.<br/>
 
-Communication between the fronent and the electron environment is done via messages. All messages are send from the "Shared/utils.tsx" module.
-In the fronend call "ipcRenderer.invoke()" to send a message, and react to it in the electron environment by using "ipcMain.handle()". 
-Return a value by using a regular "return" statement.<br/>
+Communication between the fronent and the electron environment is done via messages. All messages are send from the "Shared/utils.tsx" module. <br/>
+In the fronend call "ipcRenderer.invoke()" to send a message, and respond to it in the electron environment by using "ipcMain.handle()".  <br/>
+Return a value by using a regular "return" statement.
 
 ### Electron Store
-We use the "electron-store" library to save the user's session data (in a json file under the hood). <br/>
-We use it to remember which torrents the user seeded/downloaded in their previous seassion (identified by their private key) and re-seed/re-download the torrents in their new seassion.<br/>
+We use the "electron-store" library to save the user's session data (in a json file, under the hood). <br/>
+We use it to remember which torrents the user seeded/downloaded in their previous session (identified by their private key) and re-seed/re-download the torrents in their new seassion.<br/>
 
-###WebTorrent
+### WebTorrent
 We use the "Webtorrent" library to handle torrent download and seeding.<br/>
 
-###Packaging
+### Packaging
 run "npm run build" to make sure the packaged app will contain the lastest version of your react-app.<br/>
 run "npm run make" to package the app. The installer will be available under the "out" folder when finished.<br/>
 Note: can take a long time.<br/>
