@@ -1,5 +1,5 @@
 # dAppstore Developer Guide:
-Thus guide will help you understand how the dAppstore is build.
+Thus guide will help you understand how the dAppstore is build.<br/>
 If after reading this guide you understand what we did, please contact us immeditaly and explain it to us.
 
 ##  Web Frontend
