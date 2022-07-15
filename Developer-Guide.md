@@ -6,7 +6,10 @@ If after reading this guide you understand what we did, please contact us immedi
 ### React
 The frontend is based on the React framework.<br/>
 Components are located the 'pages' folder. <br/>
-Some popular libraries are used, such as MDBootrap for components, Formik for forms, Yup for for form validation, "react-table" for tables(duh), ReactRouter for routing and more.
+Some popular libraries are used, such as MDBootrap for components, Formik for forms, Yup for for form validation, "react-table" for tables(duh), ReactRouter for routing and more. <br/>
+
+The main/purchased/published pages are populated with apps from the blockchain (called per-page).
+
 
 ### Web3JS
 We used Web3JS to communicate with the smart contract.<br/>
@@ -29,7 +32,13 @@ When packaged, no other operations need to be done aside from clicking the .exe.
 
 Communication between the fronent and the electron environment is done via messages. All messages are send from the "Shared/utils.tsx" module. <br/>
 In the fronend call "ipcRenderer.invoke()" to send a message, and respond to it in the electron environment by using "ipcMain.handle()".  <br/>
-Return a value by using a regular "return" statement.
+Return a value by using a regular "return" statement.<br/>
+
+The "status"and "upload" pages  are displayed only in the desktop app.<br/>
+Also, options to download & update in other pages are available only when using the desktop app.<br/>
+
+All operations which involve seeding torrent, downloading torrent, getting the current active torrents (in the status page) or validating SHA values use the Electron side of the application to perform said operations.
+
 
 ### Electron Store
 We use the "electron-store" library to save the user's session data (in a json file, under the hood). <br/>
