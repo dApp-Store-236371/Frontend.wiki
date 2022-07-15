@@ -17,6 +17,8 @@ Webapp is currently hosted at : https://dappstore236371.pythonanywhere.com/#/ .<
 
 We use WalletConnect as a bridge between our application and web3 wallets such as Metamask and more.<br/>
 
+Don't forget to run "npm install" under the "reactapp" folder!
+
 ## Desktop App
 The desktop application is based on the "Electron" framework.<br/>
 Electron allows us to display the very same web application, but as a desktop application, with some additional capabilities which are not possible for an app running in a web browser environment (such as freely access the filesystem).<br/>
