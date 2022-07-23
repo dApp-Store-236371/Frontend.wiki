@@ -1,5 +1,8 @@
 Welcome to the dAppStore user guide, we will cover the following topics:
 
+**Installer Download Link**: https://drive.google.com/file/d/1X0u7sWSlICF1q-5zFboSjlULuoKtOtly/view?usp=sharing <br />
+After the install, the .exe file can be found under _AppData/local/dappstore_
+
 * How to integrate your web3 wallet
 * How to browse applications
 * How to purchase and rate applications
