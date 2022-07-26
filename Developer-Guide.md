@@ -84,8 +84,9 @@ The smart contracts are all written in solidity and located in the ‘contracts�
 The main library we used is _OpenZeppelin_, which is often referred to as "Solidity's Standard Library" and contains many useful functions such as 
 Enumerable Mappings, Ownable Contracts and many more that made this project easier to write.<br/>
 
-In order to make the project completely decentralized, there is no option to change any part of the contract once it’s deployed.<br/>
-We decided against using a modular architecture that supports switching parts because that requires an owner of the contract and if that happens, the dAppstore becomes centralized.<br/>
+
+Our goal was to achieve a fully decentralized dapp, not only it relies on the blockchain, but once deployed there will be no owner for the contract.
+This path is somewhat limiting and prevents any possible upgrades to the dapp over time. Even if disassembled to more contracts and lesser parts, none of them are replaceable. This is why we added built in tests to make sure the behavior and api of the dapp acts according to our design and plans (Although TDD should be implemented regardless of the mutability of the code).<br/>
 
 ### Tests
 Using truffle suite as the testing framework we added tests that provide use cases for the dAppstore to assure that it is working correctly before it is deployed. <br/>
