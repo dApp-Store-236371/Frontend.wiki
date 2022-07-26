@@ -68,14 +68,39 @@ Needs to run on "some machine in the world" when using the app, otherwise filter
 Is separate because no free hosting service will give you cpu time for infinite "while" loops for free (polling the blockchain).<br/>
 
 
-#Solidity Smart Contracts
-Under the "SmartContracts" repo.<br/>
-This repo contains the code for our dAppstore contract and tests which rely on Truffle and Ganache.<br/>
+# Solidity Smart Contracts
+Found under the "SmartContracts" repo.<br/>
+This repo contains the code for our dAppstore contract and tests which rely on Truffle and Ganache to run.<br/>
 
+### Architecture
+The design is based on principles of OOP.<br/>
+Each user and each app are given their own contract, which contains some methods that can update or retrieve data. <br/>
+There is also a main contract called **dAppStore** which generates instances of the user and app contracts when needed and manages them.<br/>
 
+We used ‘Ownable’ contracts for app and user contracts to limit access to the data. With this type of contract some methods are only accessible by an 'owner' contract (in our case the main dAppStore contract). <br/> 
+This assures that our contracts have a single entry point, and are accessible/mutable solely by using the dAppstore API.<br/>
 
+The smart contracts are all written in solidity and located in the ‘contracts’ folder.<br/>
+The main library we used is _OpenZeppelin_, which is often referred to as "Solidity's Standard Library" and contains many useful functions such as 
+Enumerable Mappings, Ownable Contracts and many more that made this project easier to write.<br/>
 
-## Improvment possibilities (not new features):
-* Handle state management using Redux or simillar framework.
-* Use Sass instead of vanilla css for better style management.
-* Improve responsivness (for phone screens)
+In order to make the project completely decentralized, there is no option to change any part of the contract once it’s deployed.<br/>
+We decided against using a modular architecture that supports switching parts because that requires an owner of the contract and if that happens, the dAppstore becomes centralized.<br/>
+
+### Tests
+Using truffle suite as the testing framework we added tests that provide use cases for the dAppstore to assure that it is working correctly before it is deployed. <br/>
+The tests are written using Javascript with the help of libraries such as Chai and Mocha which help make the code more readable.<br/>
+
+The Truffle framework uses a test network provided by a tool called Ganache, to which it deploys the contracts. This provides us with a fairely accurate simulation of the production environment and even provides a GUI that can be helpful in some cases.<br/>
+
+To run the tests, first install truffle suite and work according to the guide:<br/>
+https://trufflesuite.com/tutorial/  <br/>
+To compile the contracts and run the tests, use the command: "_truffle test_" <br/>
+
+### Deployment
+To deploy the smart contracts to the Ethereum network, refer to the following link: <br/>
+https://ethereum.org/en/developers/docs/smart-contracts/deploying/    <br/>
+Note that you will need some Ethereum and a connected wallet. <br/>
+It is possible to use the contract without interacting with the React based GUI, one example for that is using the site:  <br/>
+https://remix.ethereum.org/ <br/>
+Which allows to write, deploy and interact with already existing contracts. <br/>
